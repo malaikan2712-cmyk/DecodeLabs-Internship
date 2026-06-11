@@ -1,0 +1,11 @@
+total = 0
+while True: 
+      entry = input("\nEnter expense or done to finish:")
+      if entry.lower() == "done":
+           break
+      try:
+            total = total + float(entry)
+            print(f"Current total: {total:.2f}")
+      except ValueError:
+           print("Invalid, Please enter a number.")
+print(f"\nTotal Spent: {total:.2f}")
