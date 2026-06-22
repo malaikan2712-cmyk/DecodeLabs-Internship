@@ -1,0 +1,110 @@
+score = 0
+total = 15
+
+ans1 = input("What is the Capital of France: ").strip().lower()
+if ans1 == "paris":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong, The answer is Paris.")
+    
+ans2 = input("Which is the largest planet in the solar system: ").strip().lower()
+if ans2 == "jupiter":
+    print("Correct!")
+    score +=1
+else:
+    print("Wrong! The answer is Jupiter")
+
+ans3 = input("What is the fastest land animal: ").strip().lower()
+if ans3 == "cheetah":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Cheetah")
+
+ans4 = input("What is the chemical symbol for water: ").strip().lower()
+if ans4 == "h2o":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is H2O")
+
+ans5 = input("What is the hardest natural substance on Earth: ").strip().lower()
+if ans5 == "diamond":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Diamond")
+
+ans6 = input("What is the capital of Japan: ").strip().lower()
+if ans6 == "tokyo":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Tokyo")
+    
+ans7 = input("How many bones are there in a human body: ").strip().lower()
+if ans7 == "206":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is 206")
+
+ans8 = input("What is the largest ocean on Earth: ").strip().lower()
+if ans8 == "pacific":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Pacific")
+
+ans9 = input("What is the smallest prime number: ").strip().lower()
+if ans9 == "2":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is 2")
+
+ans10 = input("Who painted Mona Lisa: ").strip().lower()
+if ans10 == "leonardo da vinci":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Leonardo da Vinci")
+
+ans11 = input("What is the boiling point of water in Celsius: ").strip().lower()
+if ans11 == "100":          
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is 100")
+    
+ans12 = input("What is the largest mammal in the world: ").strip().lower()
+if ans12 == "blue whale":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Blue Whale")
+    
+ans13 = input("What gas do plants absorbs from the atmosphere: ").strip().lower()
+if ans13 == "carbon dioxide":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Carbon Dioxide")
+
+ans14 = input("What is the smallest country in the world: ").strip().lower()
+if ans14 == "vatican city":
+    print("Correct!")
+    score += 1  
+else:
+    print("Wrong! The answer is Vatican City")
+
+ans15 = input("Who invented the telephone: ").strip().lower()
+if ans15 == "alexander graham bell":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! The answer is Alexander Graham Bell")
+
+
+print(f"You scored {score}/{total}")
